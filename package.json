@@ -1,0 +1,10 @@
+{
+  "name": "experiment-6",
+  "version": "1.0.0",
+  "description": "Experiment 6 - JWT Setup based on Experiment 4",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  }
+}
